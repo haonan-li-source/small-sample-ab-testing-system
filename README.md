@@ -6,6 +6,10 @@ This project addresses online experiments with limited traffic, noisy early effe
 
 Chinese invention patent application **202511997982.0** was published on April 3, 2026. I am the first-named inventor and project lead. The application is public but has not been described here as a granted patent.
 
+![Official CNIPA publication notice issued in Chinese](docs/cnipa-publication-notice-zh-CN.png)
+
+*Official CNIPA publication notice, issued in Chinese. For international review, the key filing details are summarized in English below; no separate full-document translation is presented.*
+
 ## System design
 
 ```mermaid
@@ -32,7 +36,11 @@ Adaptive allocation changes which users see each variant over time. If the same 
 
 ## Public record and scope
 
-[`docs/publication-record.md`](docs/publication-record.md) lists the application title, applicant, inventors, publication date, and official search information. This repository summarizes only the publicly disclosed method. It does not claim implementation performance because a validated simulation or software release is not yet available.
+[`docs/publication-record.md`](docs/publication-record.md) lists the application title, applicant, inventors, publication date, and official search information. The [official Chinese publication notice](docs/cnipa-publication-notice-zh-CN.png) is included as the primary evidence. This repository summarizes only the publicly disclosed method. It does not claim implementation performance because a validated simulation or software release is not yet available.
+
+## Current conclusion and next validation step
+
+The design contribution is architectural: adaptive learning and randomized effect validation are assigned to separate traffic streams, with conservative shrinkage preventing weak early signals from immediately driving allocation. The public record supports the system concept, but it does not yet establish empirical gains in power, regret, bias, or business outcomes. A credible next step is a simulation study against fixed randomization and single-stream adaptive baselines under multiple traffic levels, effect sizes, drift patterns, and cold-start conditions.
 
 ## My role
 

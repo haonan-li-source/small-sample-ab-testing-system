@@ -9,5 +9,5 @@
 - Public disclosure date stated in the latest application materials: April 3, 2026
 - Status wording used in this repository: published invention patent application; substantive examination in progress
 
-The application can be checked through the [official CNIPA Patent Search and Analysis service](https://pss-system.cponline.cnipa.gov.cn/) using application number `202511997982.0`. The English title above is an unofficial translation provided for international reviewers; the Chinese title is the official filing title.
+The application can be checked through the [official CNIPA Patent Search and Analysis service](https://pss-system.cponline.cnipa.gov.cn/) using application number `202511997982.0`. The repository also includes the [official CNIPA publication notice](cnipa-publication-notice-zh-CN.png), issued in Chinese. The English title above is a concise unofficial rendering for international accessibility; no separate full-document translation is provided, and the Chinese title remains the official filing title.
 
