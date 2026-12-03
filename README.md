@@ -6,6 +6,8 @@ This project addresses online experiments with limited traffic, noisy early effe
 
 Chinese invention patent application **202511997982.0** was published on April 3, 2026. I am the first-named inventor and project lead. The application is public but has not been described here as a granted patent.
 
+**[View patent publication evidence →](docs/)**
+
 ## System design
 
 ![Dual-path allocation, validation, and learning architecture](docs/system-architecture.svg)
