@@ -6,10 +6,6 @@ This project addresses online experiments with limited traffic, noisy early effe
 
 Chinese invention patent application **202511997982.0** was published on April 3, 2026. I am the first-named inventor and project lead. The application is public but has not been described here as a granted patent.
 
-![Official CNIPA publication notice issued in Chinese](docs/cnipa-publication-notice-zh-CN.png)
-
-*Official CNIPA publication notice, issued in Chinese. For international review, the key filing details are summarized in English below; no separate full-document translation is presented.*
-
 ## System design
 
 ![Dual-path allocation, validation, and learning architecture](docs/system-architecture.svg)
@@ -41,7 +37,7 @@ This ordering is deliberate: uncertain evidence can reduce an existing preferenc
 
 ## Public record and scope
 
-[`docs/publication-record.md`](docs/publication-record.md) lists the application title, applicant, inventors, publication date, and official search information. The [official Chinese publication notice](docs/cnipa-publication-notice-zh-CN.png) is included as the primary evidence. This repository summarizes the publicly disclosed method and translates the original Chinese process diagrams into the English architecture figure above. It does not claim implementation performance because a validated simulation or software release is not yet available.
+The [`docs/` evidence folder](docs/) contains the publication record and official Chinese CNIPA notice. The filing details are summarized in English in the repository; a duplicate full-document translation is not included. This repository summarizes the publicly disclosed method and translates the original Chinese process diagrams into the English architecture figure above. It does not claim implementation performance because a validated simulation or software release is not yet available.
 
 ## Current conclusion and next validation step
 
