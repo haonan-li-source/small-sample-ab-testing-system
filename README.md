@@ -12,31 +12,36 @@ Chinese invention patent application **202511997982.0** was published on April 3
 
 ## System design
 
-```mermaid
-flowchart LR
-    U[Incoming traffic] --> S{Dual-stream split}
-    S --> A[Adaptive allocation stream]
-    S --> R[Independent randomized validation stream]
-    A --> C[Confidence assessment]
-    R --> E[Treatment-control effect estimate]
-    C --> D[Conservative shrinkage for weak signals]
-    E --> O[Joint experiment report]
-    D --> O
-```
+![Dual-path allocation, validation, and learning architecture](docs/system-architecture.svg)
 
-- Allocate more traffic to stable, promising variants in the primary stream.
-- Preserve an independent randomized stream for less biased treatment-control comparisons.
-- Estimate confidence from effective sample size, historical effect variability, and early-trend stability.
-- Apply conservative shrinkage when evidence is weak.
-- Transfer information from related historical experiments through a dynamic feature-association representation.
+The patent specification defines four cooperating modules rather than a single allocation rule:
+
+| Module | Function |
+|---|---|
+| Allocation-decision generation | Produces a model-guided primary decision and an independent validation decision for the same request. The validation generator maintains a short decision queue and constrains local treatment-share imbalance. |
+| Parallel computation and analysis | Aggregates outcomes under both labels and calculates primary and baseline treatment-control differences in rolling windows and at experiment completion. |
+| Evaluation and learning | Combines sample size, historical effect variability, and trend stability into a decision-confidence score. Low-confidence evidence triggers weight decay before any directional reinforcement is considered. |
+| Knowledge transfer | Maintains a dynamic feature-association graph and uses related historical features to initialize sparse or cold-start experiments. |
+
+Requests are encoded at three levels—experiment type and metric, user and request context, and experiment stage. The primary model adds an exploration term whose size depends on how often a feature pattern has been updated and how stable its recent confidence scores have been. This lets the system explore less-learned patterns without treating every experiment as unrelated.
 
 ## Why two streams
 
 Adaptive allocation changes which users see each variant over time. If the same stream is used without adjustment for both allocation and evaluation, allocation-driven differences can be mistaken for treatment effects. The validation stream keeps a randomized comparison running in parallel and provides a clearer reference for inference.
 
+## Confidence-aware learning loop
+
+1. Compute the effect difference under the primary allocation and under the randomized validation allocation.
+2. Calibrate their agreement using current sample size, historical variability for comparable experiments, and the slope and volatility of recent effect windows.
+3. Shrink associated weights toward zero when confidence is below the conservative threshold.
+4. Reinforce a direction only when confidence and effect-size conditions are both met.
+5. Update the feature-association graph and make the new weights available to later requests.
+
+This ordering is deliberate: uncertain evidence can reduce an existing preference, but it cannot immediately create a stronger one.
+
 ## Public record and scope
 
-[`docs/publication-record.md`](docs/publication-record.md) lists the application title, applicant, inventors, publication date, and official search information. The [official Chinese publication notice](docs/cnipa-publication-notice-zh-CN.png) is included as the primary evidence. This repository summarizes only the publicly disclosed method. It does not claim implementation performance because a validated simulation or software release is not yet available.
+[`docs/publication-record.md`](docs/publication-record.md) lists the application title, applicant, inventors, publication date, and official search information. The [official Chinese publication notice](docs/cnipa-publication-notice-zh-CN.png) is included as the primary evidence. This repository summarizes the publicly disclosed method and translates the original Chinese process diagrams into the English architecture figure above. It does not claim implementation performance because a validated simulation or software release is not yet available.
 
 ## Current conclusion and next validation step
 
