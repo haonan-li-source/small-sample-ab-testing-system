@@ -39,7 +39,7 @@ This ordering is deliberate: uncertain evidence can reduce an existing preferenc
 
 ## Public record and scope
 
-The [`docs/` evidence folder](docs/) contains the publication record and official Chinese CNIPA notice. The filing details are summarized in English in the repository; a duplicate full-document translation is not included. This repository summarizes the publicly disclosed method and translates the original Chinese process diagrams into the English architecture figure above. It does not claim implementation performance because a validated simulation or software release is not yet available.
+The supporting documentation in [`docs/`](docs/) includes the official Chinese CNIPA publication notice and an English summary of the filing record. The architecture figure above presents the publicly disclosed workflow in English for international review. This repository documents the system design and public filing status; empirical implementation performance is not reported because a validated simulation study or software release is not yet available.
 
 ## Current conclusion and next validation step
 
