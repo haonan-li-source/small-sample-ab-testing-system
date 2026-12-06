@@ -2,7 +2,7 @@
 
 # Small-Sample A/B Testing Allocation and Inference System
 
-[Read the full technical specification (Chinese PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-zh-CN.pdf) · [Patent publication record](docs/)
+[Read the full specification in English](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-en.pdf) · [Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-zh-CN.pdf) · [Patent publication record](docs/)
 
 This project addresses online experiments with limited traffic, noisy early effects, and adaptive allocation. The proposed system separates model-guided allocation from an independent randomized validation stream so that traffic can be used efficiently without giving up a simpler reference sample for treatment-control inference.
 
@@ -39,7 +39,7 @@ This ordering is deliberate: uncertain evidence can reduce an existing preferenc
 
 ## Public record and scope
 
-The supporting documentation in [`docs/`](docs/) includes the full Chinese technical manuscript, the official CNIPA publication notice, and an English summary of the filing record. The 23-page PDF was exported from the original Word manuscript and includes the abstract, claims, detailed description, equations, and drawings. The architecture figure above presents the publicly disclosed workflow in English for international review. This repository documents the system design and public filing status; empirical implementation performance is not reported because a validated simulation study or software release is not yet available.
+The supporting documentation in [`docs/`](docs/) includes the Chinese technical manuscript, its complete English translation, and the official CNIPA publication notice. The English edition translates the abstract, all ten claims, the detailed description, and the drawings. It retains the original equations. The architecture figure above presents the publicly disclosed workflow in English for international review. This repository documents the system design and public filing status; empirical implementation performance is not reported because a validated simulation study or software release is not yet available.
 
 ## Current conclusion and next validation step
 
