@@ -2,11 +2,11 @@
 
 # Small-Sample A/B Testing Allocation and Inference System
 
+[Read the full technical specification (Chinese PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-zh-CN.pdf) · [Patent publication record](docs/)
+
 This project addresses online experiments with limited traffic, noisy early effects, and adaptive allocation. The proposed system separates model-guided allocation from an independent randomized validation stream so that traffic can be used efficiently without giving up a simpler reference sample for treatment-control inference.
 
 Chinese invention patent application **202511997982.0** was published on April 3, 2026. I am the first-named inventor and project lead. The application is public but has not been described here as a granted patent.
-
-**[View patent publication evidence →](docs/)**
 
 ## System design
 
@@ -39,7 +39,7 @@ This ordering is deliberate: uncertain evidence can reduce an existing preferenc
 
 ## Public record and scope
 
-The supporting documentation in [`docs/`](docs/) includes the official Chinese CNIPA publication notice and an English summary of the filing record. The architecture figure above presents the publicly disclosed workflow in English for international review. This repository documents the system design and public filing status; empirical implementation performance is not reported because a validated simulation study or software release is not yet available.
+The supporting documentation in [`docs/`](docs/) includes the full Chinese technical manuscript, the official CNIPA publication notice, and an English summary of the filing record. The 23-page PDF was exported from the original Word manuscript and includes the abstract, claims, detailed description, equations, and drawings. The architecture figure above presents the publicly disclosed workflow in English for international review. This repository documents the system design and public filing status; empirical implementation performance is not reported because a validated simulation study or software release is not yet available.
 
 ## Current conclusion and next validation step
 
