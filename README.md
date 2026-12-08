@@ -41,9 +41,9 @@ This ordering is deliberate: uncertain evidence can reduce an existing preferenc
 
 The supporting documentation in [`docs/`](docs/) includes the Chinese technical manuscript, its complete English translation, and the official CNIPA publication notice. The English edition translates the abstract, all ten claims, the detailed description, and the drawings. It retains the original equations. The architecture figure above presents the publicly disclosed workflow in English for international review. This repository documents the system design and public filing status; empirical implementation performance is not reported because a validated simulation study or software release is not yet available.
 
-## Current conclusion and next validation step
+## Design contribution
 
-The design contribution is architectural: adaptive learning and randomized effect validation are assigned to separate traffic streams, with conservative shrinkage preventing weak early signals from immediately driving allocation. The public record supports the system concept, but it does not yet establish empirical gains in power, regret, bias, or business outcomes. A credible next step is a simulation study against fixed randomization and single-stream adaptive baselines under multiple traffic levels, effect sizes, drift patterns, and cold-start conditions.
+I led the design of an A/B testing framework for small-sample and cold-start experiments. It uses one traffic stream for adaptive allocation and a separate randomized stream to estimate effects. Confidence-based shrinkage limits how much weak early evidence can influence allocation. I am the first-named inventor on the published Chinese invention patent application.
 
 ## My role
 
