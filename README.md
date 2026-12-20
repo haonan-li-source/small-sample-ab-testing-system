@@ -2,7 +2,7 @@
 
 # Small-Sample A/B Testing Allocation and Inference System
 
-[Read the full specification in English](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-en.pdf) · [Chinese original](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-zh-CN.pdf) · [Patent publication record](docs/)
+[Small-Sample A/B Testing Patent Specification (English translation, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-en.pdf) · [Small-Sample A/B Testing Patent Specification (Chinese original, PDF)](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-zh-CN.pdf) · [Patent publication record](docs/)
 
 This project addresses online experiments with limited traffic, noisy early effects, and adaptive allocation. The proposed system separates model-guided allocation from an independent randomized validation stream so that traffic can be used efficiently without giving up a simpler reference sample for treatment-control inference.
 

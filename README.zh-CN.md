@@ -2,7 +2,7 @@
 
 # 小样本 A/B 测试分流与推断系统
 
-[在线阅读完整中文技术稿（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-zh-CN.pdf) · [英文全译本（PDF）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-en.pdf) · [专利公开记录](docs/)
+[小样本 A/B 测试专利技术说明书（中文原稿）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-zh-CN.pdf) · [小样本 A/B 测试专利技术说明书（英文译版）](https://haonan-li-source.github.io/lihaonan.github.io/assets/papers/small-sample-ab-testing-specification-en.pdf) · [专利公开记录](docs/)
 
 本项目面向流量有限、早期效应噪声较大且需要自适应分流的在线实验。系统将模型驱动的主分流与独立随机验证流分开，在提高流量利用效率的同时保留更清晰的处理组—对照组推断样本。
 
